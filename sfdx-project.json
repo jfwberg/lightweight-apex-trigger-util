@@ -1,0 +1,26 @@
+{
+  "packageDirectories": [
+    {
+      "versionName": "v65.0 - 0.1.0",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "force-app/package",
+      "default": true,
+      "package": "Lightweight - Apex Trigger Util",
+      "versionDescription": "A lightweight set of commonly used Apex Trigger Utilities",
+      "dependencies": [
+        {
+          "package": "Lightweight - Apex Unit Test Util v2@2.7.0-1"
+        }
+      ]
+    }
+  ],
+  "name": "lightweight-apex-trigger-util",
+  "namespace": "utl",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "65.0",
+  "packageAliases": {
+    "Lightweight - Apex Unit Test Util v2@2.7.0-1": "04tP3000001adwjIAA",
+    "Lightweight - Apex Trigger Util": "0HoP300000001grKAA",
+    "Lightweight - Apex Trigger Util@0.1.0-3": "04tP3000001bUo9IAE"
+  }
+}
